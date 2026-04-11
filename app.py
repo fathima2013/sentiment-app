@@ -1,5 +1,5 @@
 from flask import Flask, request, jsonify, render_template
-from tensorflow.keras.models import load_model
+from keras.models import load_model
 from tensorflow.keras.preprocessing.sequence import pad_sequences
 import pickle
 import numpy as np
